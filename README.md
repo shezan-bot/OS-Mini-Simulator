@@ -1,10 +1,10 @@
 OS Mini Simulator- Java Project
 
 **Team Members:**
-- Shezan: 01)
-- Bishal: 02)
-- Razibul: 03)
-- Borsha: 04)
+- Shezan: (01)
+- Bishal: (02)
+- Razibul: (03)
+- Borsha: (04)
 
 **Course:** Operating System and System Programming
 **Lecturer:** Md. Fayzul Islam
